@@ -37,19 +37,21 @@ There are pre-built images availabes in the following Dockerhub repositories :
 ###### Creating new images
 Use the scripts available in the [docker_datacube](https://github.com/MizarWeb/DataCube/tree/master/docker_datacube) or [docker_datacube_and_server](https://github.com/MizarWeb/DataCube/tree/master/docker_datacube_and_server) folders to create a new image.
 
-##### <a name='Installdependencies'></a>Install dependencies
+##### Without Docker
+
+###### <a name='Installdependencies'></a>Install dependencies
 ```bash
  npm install
  ```
 
-##### <a name='RuninDevelopment'></a>Run in Development
+###### <a name='RuninDevelopment'></a>Run in Development
 1. Run 
 ```bash
 npm start
  ```
 2. Open `localhost:4200` in your browser
 
-##### <a name='RuninProduction'></a>Run in Production
+###### <a name='RuninProduction'></a>Run in Production
 1. Run 
 ```bash
 npm run build && mv build/ datacube/ && cp -R datacube/ <http-server>/
