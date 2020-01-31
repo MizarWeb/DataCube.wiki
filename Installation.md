@@ -55,5 +55,5 @@ npm run build && mv build/ datacube/ && cp -R datacube/ <http-server>/
 ```
 2. Open `<youdomain>/datacube/` in your browser
 
-##### <a name='AsaplugininMizarWidget'></a>As a plugin in MizarWidget
+### <a name='AsaplugininMizarWidget'></a>As a plugin in MizarWidget
 <-TODO->
