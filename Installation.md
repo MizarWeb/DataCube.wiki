@@ -3,6 +3,8 @@
 	* [Prerequisite](#Prerequisite)
 		* [DataCubeServer](#DataCubeServer)
 	* [Standalone](#Standalone)
+		* [With Docker](#WithDocker)
+		* [Without Docker](#WithoutDocker)
 	* [As a plugin in MizarWidget](#AsaplugininMizarWidget)
 
 <!-- vscode-markdown-toc-config
@@ -38,7 +40,7 @@ There are pre-built images availabes in the following Dockerhub repositories :
 Use the scripts available in the [docker_datacube](https://github.com/MizarWeb/DataCube/tree/master/docker_datacube) or [docker_datacube_and_server](https://github.com/MizarWeb/DataCube/tree/master/docker_datacube_and_server) folders to create a new image.
 To do so, follow the doc available in the README.md of each folder. 
 
-#### Without Docker
+#### <a name='WithoutDocker'></a>Without Docker
 
 ##### <a name='Installdependencies'></a>Install dependencies
 ```bash
