@@ -3,6 +3,7 @@
 	* [Prerequisite](#Prerequisite)
 		* [DataCubeServer](#DataCubeServer)
 	* [Standalone](#Standalone)
+        * [As a plugin in MizarWidget](#AsaplugininMizarWidget)
 
 <!-- vscode-markdown-toc-config
 	numbering=false
