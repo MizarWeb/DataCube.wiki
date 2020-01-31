@@ -1,6 +1,7 @@
 # About
 
 * [Introduction](Home)
+* [Usage](Usage)
 *  [Licence](Licence)
 *  [Credits](Credits)
 
