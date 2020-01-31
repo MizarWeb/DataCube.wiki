@@ -15,7 +15,7 @@
 ### <a name='Prerequisite'></a>Prerequisite
 
 #### <a name='DataCubeServer'></a>DataCubeServer
-As explained in the [Overview](https://github.com/MizarWeb/DataCube/wiki/Home#DataCubeServer) 
+As explained in the [Introduction](https://github.com/MizarWeb/DataCube/wiki/Home#DataCubeServer) 
 
 1. Install and launch [DataCubeServer](https://github.com/MizarWeb/DataCubeServer) following the instructions of the project.
 
