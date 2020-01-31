@@ -1,9 +1,10 @@
 # About
 
- * [Introduction](Introduction)
+* [Introduction](Introduction)
 *  [Licence](Licence)
 *  [Credits](Credits)
 
 # Technical information
-* [Installation](Installation)
 
+* [Installation](Installation)
+* [Development](Development)
