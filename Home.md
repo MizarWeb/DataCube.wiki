@@ -31,7 +31,7 @@ DataCube needs another application that reads the cube files and returns the cub
 
 An example of such an application that works with Fits ant NetCDF files is provided with the project [DataCubeServer](https://github.com/MizarWeb/DataCubeServer). 
 
-| ![DataCube button available when DataCube is installed as a plugin in MizarWidget](https://github.com/MizarWeb/DataCube/wiki/images/DC_plugin_MizarWidget.png)| 
+| ![DataCube operation with DataCubeServer](https://github.com/MizarWeb/DataCube/wiki/images/DatacubeServer_en.png)| 
 |:--:| 
 | * - DataCube operation with DataCubeServer - * |
 | dfgdgdgfgdfdgg |
