@@ -1,8 +1,6 @@
 # CNES DataCube Wiki.
 
-## Quick Introduction
-
-### Usage
+## Usage
 
 CNES DataCube is a javascript application to explore data cubes with two positional dimensions and one spectral dimension. 
 Its main functionalities are :
@@ -15,9 +13,9 @@ Its main functionalities are :
 |:--:| 
 | _Screenshot of the home page in DataCube_ |
 
-### Operation
+## Operation
 
-#### Standalone or as a Plugin
+### Standalone or as a Plugin
 
 DataCube is a javascript application that can be used as a standalone app (see image herein before) or as a plugin in [MizarWidget](https://github.com/MizarWeb/MizarWidget).  
 
@@ -25,7 +23,7 @@ DataCube is a javascript application that can be used as a standalone app (see i
 |:--:| 
 | _Screenshot MizarWidget with DataCube installed as a plugin_ |
 
-#### DataCubeServer
+### DataCubeServer
 
 DataCube needs another application that reads the cube files and returns the cube data in json following the DataCube [API](SERVER\README.md).
 
