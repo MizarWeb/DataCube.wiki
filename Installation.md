@@ -1,23 +1,19 @@
 <!-- vscode-markdown-toc -->
-* [Prerequisite](#Prerequisite)
-	* [DataCubeServer](#DataCubeServer)
-* [Standalone](#Standalone)
-		* [With Docker](#WithDocker)
-		* [Install dependencies](#Installdependencies)
-		* [Run in Development](#RuninDevelopment)
-		* [Run in Production](#RuninProduction)
-		* [As a plugin in MizarWidget](#AsaplugininMizarWidget)
+* [Install DataCube](#InstallDataCube)
+	* [Prerequisite](#Prerequisite)
+		* [DataCubeServer](#DataCubeServer)
+	* [Standalone](#Standalone)
 
 <!-- vscode-markdown-toc-config
 	numbering=false
 	autoSave=true
 	/vscode-markdown-toc-config -->
 <!-- /vscode-markdown-toc -->
-# Install DataCube
+## <a name='InstallDataCube'></a>Install DataCube
 
-## <a name='Prerequisite'></a>Prerequisite
+### <a name='Prerequisite'></a>Prerequisite
 
-### <a name='DataCubeServer'></a>DataCubeServer
+#### <a name='DataCubeServer'></a>DataCubeServer
 As explained in the [Overview](https://github.com/MizarWeb/DataCube/wiki/Home#DataCubeServer) 
 
 1. Install and launch [DataCubeServer](https://github.com/MizarWeb/DataCubeServer) following the instructions of the project.
@@ -28,36 +24,36 @@ wget -P <path>/public http://idoc-herschel.ias.u-psud.fr/sitools/datastorage/use
 
 ```
 
-## <a name='Standalone'></a>Standalone 
+### <a name='Standalone'></a>Standalone 
 
-#### <a name='WithDocker'></a>With Docker
+##### <a name='WithDocker'></a>With Docker
 
-##### Existing images
+###### Existing images
 There are pre-built images availabes in the following Dockerhub repositories :
 - [idocias/datacube](https://hub.docker.com/r/idocias/datacube)
 - [idocias/datacube_and_server](https://hub.docker.com/r/idocias/datacube-and-server)
 
-##### Creating new images
+###### Creating new images
 Use the scripts available in the [docker_datacube](https://github.com/MizarWeb/DataCube/tree/master/docker_datacube) or [docker_datacube_and_server](https://github.com/MizarWeb/DataCube/tree/master/docker_datacube_and_server) folders to create a new image.
 
-#### <a name='Installdependencies'></a>Install dependencies
+##### <a name='Installdependencies'></a>Install dependencies
 ```bash
  npm install
  ```
 
-#### <a name='RuninDevelopment'></a>Run in Development
+##### <a name='RuninDevelopment'></a>Run in Development
 1. Run 
 ```bash
 npm start
  ```
 2. Open `localhost:4200` in your browser
 
-#### <a name='RuninProduction'></a>Run in Production
+##### <a name='RuninProduction'></a>Run in Production
 1. Run 
 ```bash
 npm run build && mv build/ datacube/ && cp -R datacube/ <http-server>/
 ```
 2. Open `<youdomain>/datacube/` in your browser
 
-#### <a name='AsaplugininMizarWidget'></a>As a plugin in MizarWidget
+##### <a name='AsaplugininMizarWidget'></a>As a plugin in MizarWidget
 <-TODO->

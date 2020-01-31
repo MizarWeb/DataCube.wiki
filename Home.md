@@ -9,7 +9,6 @@
 	autoSave=true
 	/vscode-markdown-toc-config -->
 <!-- /vscode-markdown-toc -->
-# CNES DataCube Wiki.
 
 ## <a name='Usage'></a>Usage
 
