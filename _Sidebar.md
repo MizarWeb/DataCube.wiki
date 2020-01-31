@@ -1,4 +1,4 @@
-# About
+# Outline
 
 * [Introduction](Home)
 * [Installation](Installation)
