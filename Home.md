@@ -1,17 +1,17 @@
 <!-- vscode-markdown-toc -->
-* 1. [Usage](#Usage)
-* 2. [Operation](#Operation)
-	* 2.1. [Standalone or as a Plugin](#StandaloneorasaPlugin)
-	* 2.2. [DataCubeServer](#DataCubeServer)
+* [Usage](#Usage)
+* [Operation](#Operation)
+	* [Standalone or as a Plugin](#StandaloneorasaPlugin)
+	* [DataCubeServer](#DataCubeServer)
 
 <!-- vscode-markdown-toc-config
-	numbering=true
+	numbering=false
 	autoSave=true
 	/vscode-markdown-toc-config -->
 <!-- /vscode-markdown-toc -->
 # CNES DataCube Wiki.
 
-##  1. <a name='Usage'></a>Usage
+## <a name='Usage'></a>Usage
 
 CNES DataCube is a javascript application to explore data cubes with two positional dimensions and one spectral dimension. 
 Its main functionalities are :
@@ -24,9 +24,9 @@ Its main functionalities are :
 |:--:| 
 | _Screenshot of the home page in DataCube_ |
 
-##  2. <a name='Operation'></a>Operation
+## <a name='Operation'></a>Operation
 
-###  2.1. <a name='StandaloneorasaPlugin'></a>Standalone or as a Plugin
+### <a name='StandaloneorasaPlugin'></a>Standalone or as a Plugin
 
 DataCube is a javascript application that can be used as a standalone app (see image herein before) or as a plugin in [MizarWidget](https://github.com/MizarWeb/MizarWidget).  
 
@@ -34,7 +34,7 @@ DataCube is a javascript application that can be used as a standalone app (see i
 |:--:| 
 | _Screenshot MizarWidget with DataCube installed as a plugin_ |
 
-###  2.2. <a name='DataCubeServer'></a>DataCubeServer
+### <a name='DataCubeServer'></a>DataCubeServer
 
 DataCube needs another application that reads the cube files and returns the cube data in json following the DataCube [API](SERVER\README.md).
 

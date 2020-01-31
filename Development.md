@@ -1,14 +1,14 @@
 <!-- vscode-markdown-toc -->
-* 1. [Development server](#Developmentserver)
-* 2. [Code scaffolding](#Codescaffolding)
-* 3. [Additional tools](#Additionaltools)
-* 4. [Tools](#Tools)
-* 5. [Libraries](#Libraries)
-* 6. [Coding guides](#Codingguides)
-* 7. [Other documentation](#Otherdocumentation)
+* [Development server](#Developmentserver)
+* [Code scaffolding](#Codescaffolding)
+* [Additional tools](#Additionaltools)
+* [Tools](#Tools)
+* [Libraries](#Libraries)
+* [Coding guides](#Codingguides)
+* [Other documentation](#Otherdocumentation)
 
 <!-- vscode-markdown-toc-config
-	numbering=true
+	numbering=false
 	autoSave=true
 	/vscode-markdown-toc-config -->
 <!-- /vscode-markdown-toc -->
@@ -69,13 +69,13 @@ forget to prepend `--` to pass arguments to npm scripts).
 
 The default build environment is `prod`.
 
-##  1. <a name='Developmentserver'></a>Development server
+## <a name='Developmentserver'></a>Development server
 
 Run `npm start` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change
 any of the source files.
 You should not use `ng serve` directly, as it does not use the backend proxy configuration by default.
 
-##  2. <a name='Codescaffolding'></a>Code scaffolding
+## <a name='Codescaffolding'></a>Code scaffolding
 
 Run `npm run generate -- component <name>` to generate a new component. You can also use
 `npm run generate -- directive|pipe|service|class|module`.
@@ -83,7 +83,7 @@ Run `npm run generate -- component <name>` to generate a new component. You can 
 If you have installed [angular-cli](https://github.com/angular/angular-cli) globally with `npm install -g @angular/cli`,
 you can also use the command `ng generate` directly.
 
-##  3. <a name='Additionaltools'></a>Additional tools
+## <a name='Additionaltools'></a>Additional tools
 
 Tasks are mostly based on the `angular-cli` tool. Use `ng help` to get more help or go check out the
 [Angular-CLI README](https://github.com/angular/angular-cli).
@@ -93,7 +93,7 @@ Tasks are mostly based on the `angular-cli` tool. Use `ng help` to get more help
 The app template is based on [HTML5](http://whatwg.org/html), [TypeScript](http://www.typescriptlang.org) and
 [Sass](http://sass-lang.com). The translation files use the common [JSON](http://www.json.org) format.
 
-##  4. <a name='Tools'></a>Tools
+## <a name='Tools'></a>Tools
 
 Development, build and quality processes are based on [angular-cli](https://github.com/angular/angular-cli) and
 [NPM scripts](https://docs.npmjs.com/misc/scripts), which includes:
@@ -109,7 +109,7 @@ Development, build and quality processes are based on [angular-cli](https://gith
   [Stylelint](http://stylelint.io) and [HTMLHint](http://htmlhint.com/)
 - Local knowledgebase server using [Hads](https://github.com/sinedied/hads)
 
-##  5. <a name='Libraries'></a>Libraries
+## <a name='Libraries'></a>Libraries
 
 - [Angular](https://angular.io)
 - [Bootstrap 4](https://v4-alpha.getbootstrap.com)
@@ -123,7 +123,7 @@ Development, build and quality processes are based on [angular-cli](https://gith
 - [Primeng](https://www.primefaces.org/primeng/#/slider)
 - [Mizar](https://github.com/MizarWeb/Mizar)
 
-##  6. <a name='Codingguides'></a>Coding guides
+## <a name='Codingguides'></a>Coding guides
 
 - [Angular](docs/coding-guides/angular.md)
 - [TypeScript](docs/coding-guides/typescript.md)
@@ -132,7 +132,7 @@ Development, build and quality processes are based on [angular-cli](https://gith
 - [Unit tests](docs/coding-guides/unit-tests.md)
 - [End-to-end tests](docs/coding-guides/e2e-tests.md)
 
-##  7. <a name='Otherdocumentation'></a>Other documentation
+## <a name='Otherdocumentation'></a>Other documentation
 
 - [I18n guide](docs/i18n.md)
 - [Working behind a corporate proxy](docs/corporate-proxy.md)
