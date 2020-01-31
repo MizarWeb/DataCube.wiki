@@ -13,7 +13,7 @@ Its main functionalities are :
 
 | ![Screenshot of the home page in DataCube ](https://github.com/MizarWeb/DataCube/wiki/images/home.png) | 
 |:--:| 
-| * - Screenshot of the home page in DataCube - * |
+| _Screenshot of the home page in DataCube_ |
 
 ### Operation
 
@@ -23,7 +23,7 @@ DataCube is a javascript application that can be used as a standalone app (see i
 
 | ![DataCube button available when DataCube is installed as a plugin in MizarWidget](https://github.com/MizarWeb/DataCube/wiki/images/DC_plugin_MizarWidget.png)| 
 |:--:| 
-| * - Screenshot MizarWidget with DataCube installed as a plugin - * |
+| _Screenshot MizarWidget with DataCube installed as a plugin_ |
 
 #### DataCubeServer
 
@@ -33,7 +33,7 @@ An example of such an application that works with Fits ant NetCDF files is provi
 
 | ![DataCube operation with DataCubeServer](https://github.com/MizarWeb/DataCube/wiki/images/DatacubeServer_en.png)| 
 |:--:| 
-| * - DataCube operation with DataCubeServer - * |
+|  _DataCube operation with DataCubeServer_ |
 
 1. The user loads the DataCube url in his web browser.
 1. The server returns the DataCube app as a javascript file.
