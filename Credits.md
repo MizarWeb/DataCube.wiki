@@ -1,1 +1,1 @@
-See [CREDITS.md](CREDITS.md)
+See [CREDITS.md](https://github.com/MizarWeb/DataCube/blob/master/CREDITS.md)
