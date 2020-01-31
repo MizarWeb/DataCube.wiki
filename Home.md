@@ -11,10 +11,29 @@ Its main functionalities are :
 - an Histogram to select the pixel values to focus on and adjust the color gradients accordingly
 - a Metadata bloc to display the file informations
 
-![Screenshot of the home page in DataCube ](https://github.com/MizarWeb/DataCube/wiki/images/home.png)
+| ![Screenshot of the home page in DataCube ](https://github.com/MizarWeb/DataCube/wiki/images/home.png) | 
+|:--:| 
+| * - Screenshot of the home page in DataCube - * |
 
 ### Operation
 
-DataCube is a javascript application that can be used as a standalone app or as a plugin in [MizarWidget](https://github.com/MizarWeb/MizarWidget).  
+#### Standalone or as a Plugin
 
-![DataCube button available when DataCube is installed as a plugin in MizarWidget](https://github.com/MizarWeb/DataCube/wiki/images/DC_plugin_MizarWidget.png)
+DataCube is a javascript application that can be used as a standalone app (see image herein before) or as a plugin in [MizarWidget](https://github.com/MizarWeb/MizarWidget).  
+
+| ![DataCube button available when DataCube is installed as a plugin in MizarWidget](https://github.com/MizarWeb/DataCube/wiki/images/DC_plugin_MizarWidget.png)| 
+|:--:| 
+| * - Screenshot MizarWidget with DataCube installed as a plugin - * |
+
+#### DataCubeServer
+
+DataCube needs another application that reads the cube files and returns the cube data in json following the DataCube [API](SERVER\README.md).
+
+An example of such an application that works with Fits ant NetCDF files is provided with the project [DataCubeServer](https://github.com/MizarWeb/DataCubeServer). 
+
+| ![DataCube operation with DataCubeServer](https://github.com/MizarWeb/DataCube/wiki/images/DatacubeServer_en.png)| 
+|:--:| 
+| * - DataCube operation with DataCubeServer - * |
+| dfgdgdgfgdfdgg |
+
+
