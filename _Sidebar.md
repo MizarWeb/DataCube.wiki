@@ -2,7 +2,7 @@
 
 * [Introduction](Home)
 * [Installation](Installation)
-* [Usage](Usage)
+* [How to use](Usage)
 * [Technical informations](Development)
 *  [Licence](Licence)
 *  [Credits](Credits)
