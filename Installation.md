@@ -27,32 +27,32 @@ wget -P <path>/public http://idoc-herschel.ias.u-psud.fr/sitools/datastorage/use
 
 ### <a name='Standalone'></a>Standalone 
 
-##### <a name='WithDocker'></a>With Docker
+#### <a name='WithDocker'></a>With Docker
 
-###### Existing images
+##### Existing images
 There are pre-built images availabes in the following Dockerhub repositories :
 - [idocias/datacube](https://hub.docker.com/r/idocias/datacube)
 - [idocias/datacube_and_server](https://hub.docker.com/r/idocias/datacube-and-server)
 
-###### Creating new images
+##### Creating new images
 Use the scripts available in the [docker_datacube](https://github.com/MizarWeb/DataCube/tree/master/docker_datacube) or [docker_datacube_and_server](https://github.com/MizarWeb/DataCube/tree/master/docker_datacube_and_server) folders to create a new image.
 To do so, follow the doc available in the README.md of each folder. 
 
-##### Without Docker
+#### Without Docker
 
-###### <a name='Installdependencies'></a>Install dependencies
+##### <a name='Installdependencies'></a>Install dependencies
 ```bash
  npm install
  ```
 
-###### <a name='RuninDevelopment'></a>Run in Development
+##### <a name='RuninDevelopment'></a>Run in Development
 1. Run 
 ```bash
 npm start
  ```
 2. Open `localhost:4200` in your browser
 
-###### <a name='RuninProduction'></a>Run in Production
+##### <a name='RuninProduction'></a>Run in Production
 1. Run 
 ```bash
 npm run build && mv build/ datacube/ && cp -R datacube/ <http-server>/
