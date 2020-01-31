@@ -15,7 +15,7 @@
 CNES DataCube is a javascript application to explore data cubes with two positional dimensions and one spectral dimension. 
 Its main functionalities are :
 - a Slider to view each spectral picture of the cube with different color gradients
-- a Specter graph to visualize the value of selected pixel though each slide
+- a Spectrum graph to visualize the value of selected pixel though each slide
 - an Histogram to select the pixel values to focus on and adjust the color gradients accordingly
 - a Metadata bloc to display the file informations
 
