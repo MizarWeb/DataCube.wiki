@@ -34,7 +34,13 @@ An example of such an application that works with Fits ant NetCDF files is provi
 | ![DataCube operation with DataCubeServer](https://github.com/MizarWeb/DataCube/wiki/images/DatacubeServer_en.png)| 
 |:--:| 
 | * - DataCube operation with DataCubeServer - * |
-| dfgdgdgfgdfdgg |
 
+1. The user loads the DataCube url in his web browser.
+1. The server returns the DataCube app as a javascript file.
+1. The DataCube apps is executed in the web browser. The user select a cube to display in with the search functionality. 
+1. DataCube sends a request to the DataCubeServer asking for the cube information.
+1. DataCubeServer reads the file 
+1. DataCubeServer formats the file information in json following the DataCube API.
+1. DataCube displays the cube data in the web browser.
 
 
