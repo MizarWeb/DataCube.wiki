@@ -1,6 +1,6 @@
 # About
 
- * [Home](Home)
+ * [Introduction](Introduction)
 *  [Licence](Licence)
 *  [Credits](Credits)
 
