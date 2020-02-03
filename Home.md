@@ -9,7 +9,7 @@
 	autoSave=true
 	/vscode-markdown-toc-config -->
 <!-- /vscode-markdown-toc -->
-
+# Introduction
 ## <a name='Usage'></a>Usage
 
 CNES DataCube is a javascript application to explore data cubes with two positional dimensions and one spectral dimension. 
