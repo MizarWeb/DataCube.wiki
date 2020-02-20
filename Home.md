@@ -35,7 +35,7 @@ DataCube is a javascript application that can be used as a standalone app (see i
 
 ### <a name='DataCubeServer'></a>DataCubeServer
 
-DataCube needs another application that reads the cube files and returns the cube data in json following the DataCube [API](https://github.com/MizarWeb/DataCube/blob/master/SERVER/README.md).
+DataCube needs another application that reads the cube files and returns the cube data in json following the DataCube [API](https://github.com/MizarWeb/DataCube/wiki/API-server-documentation).
 
 An example of such an application that works with Fits ant NetCDF files is provided with the project [DataCubeServer](https://github.com/MizarWeb/DataCubeServer). 
 
