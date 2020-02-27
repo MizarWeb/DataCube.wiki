@@ -3,7 +3,7 @@
 * 2. [List Files](#ListFiles)
 * 3. [Get Header of cube](#Getheaderofcube)
 * 4. [Get slide of cube](#Getslideofcube)
-* 5. [Get spectre values](#Getspectrevalues)
+* 5. [Get specter values](#Getspectervalues)
 
 <!-- vscode-markdown-toc-config
 	numbering=true
@@ -31,7 +31,7 @@ Json response example :
 ```
 
 ##  2. <a name='ListFiles'></a>List Files 
-(API return all files availables : files containing into private and public folders): Method GET
+(API return all files available : files containing into private and public folders): Method GET
 http://localhost:8081/cubeExplorer/rest/listFiles
 
 Json response example :
@@ -186,7 +186,7 @@ Json response example for url http://localhost:8081/cubeExplorer/rest/slide?entr
 ```
 </details>
 
-##  5. <a name='Getspectrevalues'></a>Get spectre values 
+##  5. <a name='Getspectervalues'></a>Get specter values 
 Method GET
 
 - Parameter entry : input file (with extension)
