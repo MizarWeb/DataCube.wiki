@@ -31,7 +31,7 @@ Json response example :
 ```
 
 ##  2. <a name='ListFiles'></a>List Files 
-(API return all files availables : files conatining into private and public folders): Method GET
+(API return all files availables : files containing into private and public folders): Method GET
 http://localhost:8081/cubeExplorer/rest/listFiles
 
 Json response example :
