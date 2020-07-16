@@ -122,45 +122,42 @@ Json response example for url  http://localhost:8081/cubeExplorer/rest/header?en
   
 ```json
 {
-"response": {
-"feature": {
-"geometry": {
-"coordinates": [
-0,
-0
-],
-"type": "Point"
-},
-"type": "Feature",
-"properties": {
-"metadata": [],
-"fileType": "fits",
-"dimensions": {
-"typeVal": "Value",
-"typeY": "DEC--TAN",
-"stepZ": 0.29979246854782104,
-"typeX": "RA---TAN",
-"stepX": -0.004861111287027597,
-"stepY": 0.004861111287027597,
-"refLat": "-16.216666666666665",
-"unitX": "deg",
-"refX": "6.0",
-"unitY": "deg",
-"unitZ": "GHz",
-"refZ": "953.0",
-"refY": "8.0",
-"unitVal": "W m-2 Hz-1 sr-1",
-"refLevel": "732.39297489",
-"typeZ": "Frequency",
-"dimZ": 1905,
-"dimY": 15,
-"dimX": 12,
-"refLon": "275.0937083333333"
-}
-}
-}
-},
-"status": "OK"
+   "response":{
+      "feature":{
+         "geometry":{
+            "coordinates":[0,0],
+            "type":"Point"
+         },
+         "type":"Feature",
+         "properties":{
+            "metadata":[],
+            "fileType":"fits",
+            "dimensions":{
+               "typeVal":"Value",
+               "typeY":"DEC--TAN",
+               "stepZ":0.29979246854782104,
+               "typeX":"RA---TAN",
+               "stepX":-0.004861111287027597,
+               "stepY":0.004861111287027597,
+               "refLat":"-16.216666666666665",
+               "unitX":"deg",
+               "refX":"6.0",
+               "unitY":"deg",
+               "unitZ":"GHz",
+               "refZ":"953.0",
+               "refY":"8.0",
+               "unitVal":"W m-2 Hz-1 sr-1",
+               "refLevel":"732.39297489",
+               "typeZ":"Frequency",
+               "dimZ":1905,
+               "dimY":15,
+               "dimX":12,
+               "refLon":"275.0937083333333"
+            }
+         }
+      }
+   },
+   "status":"OK"
 }
 ```
 </details>
