@@ -60,11 +60,15 @@ Json response example :
 
 ##  3. <a name='Getheaderofcube'></a>Get header of cube 
 (following parameter return metadata and values to calculate lat/long)
+
+`http://localhost:8081/cubeExplorer/rest/header?entry=<file_name>&metadata=<metadata_value>`
+
 - Parameter entry : input file (with extension)
 -  Parameter metadata : 
     - if metadata parameter is not present, api return all metadata of file.
     - if metadata parameter is present with empty value, api return feature containing all properties 
-http://localhost:8081/cubeExplorer/rest/header?entry=<file>&metadata=<metadata_value>
+    - if metadata parameter is present with value, api return metadatas with response.feature.properties.metadata table containing only one entry.
+
 
 Json response example for url "http://localhost:8081/cubeExplorer/rest/header?entry=1342228703_M17-2_SPIRE-FTS_15.0.3244_HR_SLW_gridding_cube.fits"
 <details open>
@@ -109,9 +113,60 @@ Json response example for url "http://localhost:8081/cubeExplorer/rest/header?en
 	"status":"OK"
 }
 ```
+
+Json response example for url  http://localhost:8081/cubeExplorer/rest/header?entry=1342228703_M17-2_SPIRE-FTS_15.0.3244_HR_SLW_gridding_cube.fits&metadata=empty
+</details>
+<details>
+  <summary> &larr; <small>click here to collapse/expand json</small>
+</summary>
+  
+```json
+{
+"response": {
+"feature": {
+"geometry": {
+"coordinates": [
+0,
+0
+],
+"type": "Point"
+},
+"type": "Feature",
+"properties": {
+"metadata": [],
+"fileType": "fits",
+"dimensions": {
+"typeVal": "Value",
+"typeY": "DEC--TAN",
+"stepZ": 0.29979246854782104,
+"typeX": "RA---TAN",
+"stepX": -0.004861111287027597,
+"stepY": 0.004861111287027597,
+"refLat": "-16.216666666666665",
+"unitX": "deg",
+"refX": "6.0",
+"unitY": "deg",
+"unitZ": "GHz",
+"refZ": "953.0",
+"refY": "8.0",
+"unitVal": "W m-2 Hz-1 sr-1",
+"refLevel": "732.39297489",
+"typeZ": "Frequency",
+"dimZ": 1905,
+"dimY": 15,
+"dimX": 12,
+"refLon": "275.0937083333333"
+}
+}
+}
+},
+"status": "OK"
+}
+```
 </details>
 
-To get only the NAXIS1 information in this table, add the parameter "&metadata=NAXIS1" to the url.
+Json example for url http://localhost:8081/cubeExplorer/rest/header?entry=1342228703_M17-2_SPIRE-FTS_15.0.3244_HR_SLW_gridding_cube.fits&metadata=NAXIS1 
+
 <details>
   <summary> &larr; <small>click here to collapse/expand json</small>
 </summary>
