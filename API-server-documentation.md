@@ -1,3 +1,8 @@
+> **Note :** [a request has been issued ](https://github.com/MizarWeb/MizarWeb.github.io/issues/34)to update this API to something simpler and more intuitive. 
+
+***
+
+
 <!-- vscode-markdown-toc -->
 * 1. [Identification](#Identification)
 * 2. [List Files](#ListFiles)
@@ -10,6 +15,8 @@
 	autoSave=true
 	/vscode-markdown-toc-config -->
 <!-- /vscode-markdown-toc -->
+
+
 
 
 ##  1. <a name='Identification'></a>Identification 
